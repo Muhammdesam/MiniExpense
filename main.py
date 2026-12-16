@@ -1,4 +1,4 @@
-from expense import add_expense, list_expenses, total_expenses, delete_expense
+from expense import add_expense, list_expenses, total_expenses, delete_expense ,clear_expenses 
 
 
 def main():
