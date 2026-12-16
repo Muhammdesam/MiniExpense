@@ -1,8 +1,10 @@
+import math
+
 expenses = []
 
 
 def add_expense(amount):
-    if amount <= 0:
+    if not math.isfinite(amount) or amount <= 0:
         return "Invalid amount"
 
     expenses.append(amount)
