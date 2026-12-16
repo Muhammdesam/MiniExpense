@@ -18,6 +18,9 @@ def list_expenses():
 def total_expenses():
     return round(sum(expenses), 2)
 
+def count_expenses():
+    return len(expenses)
+
 
 def delete_expense(amount):
     if amount in expenses:

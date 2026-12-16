@@ -1,4 +1,4 @@
-from expense import add_expense, list_expenses, total_expenses, delete_expense, clear_expenses
+from expense import add_expense, list_expenses, total_expenses, delete_expense, clear_expenses, count_expenses
 
 
 def main():
@@ -9,7 +9,8 @@ def main():
         print("3. Total Expenses")
         print("4. Delete Expense")
         print("5. Clear All Expenses")
-        print("6. Exit")
+        print("6. Count Expenses")
+        print("7. Exit")
 
         choice = input("\nChoose an option: ")
 
@@ -37,6 +38,9 @@ def main():
             print(clear_expenses())
 
         elif choice == "6":
+            print("Number of expenses:", count_expenses())
+
+        elif choice == "7":
             print("Goodbye!")
             break
 
