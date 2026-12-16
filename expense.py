@@ -1,5 +1,6 @@
 expenses = []
 
+
 def add_expense(amount):
     if amount <= 0:
         return "Invalid amount"
@@ -15,6 +16,7 @@ def list_expenses():
 def total_expenses():
     return round(sum(expenses), 2)
 
+
 def delete_expense(amount):
     if amount in expenses:
         expenses.remove(amount)
@@ -25,3 +27,4 @@ def delete_expense(amount):
 
 def clear_expenses():
     expenses.clear()
+    return "All expenses cleared successfully"
