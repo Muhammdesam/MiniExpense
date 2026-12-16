@@ -13,8 +13,7 @@ def list_expenses():
 
 
 def total_expenses():
-    return sum(expenses)
-
+    return round(sum(expenses), 2)
 
 def delete_expense(amount):
     if amount in expenses:
