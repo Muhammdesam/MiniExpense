@@ -1,5 +1,5 @@
 import pytest
-from expense import add_expense, count_expenses, clear_expenses
+from expense import add_expense, count_expenses, clear_expenses, delete_expense, list_expenses
 
 
 @pytest.fixture(autouse=True)
@@ -23,6 +23,14 @@ def test_three_expenses():
     add_expense(200)
     add_expense(300)
     assert count_expenses() == 3
+
+def test_delete_missing_expense():
+    add_expense(100)
+
+    result = delete_expense(200)
+
+    assert result == "Expense not found"
+    assert list_expenses() == [100]
 
 
 @pytest.mark.parametrize("amount, expected_message, expected_count", [
